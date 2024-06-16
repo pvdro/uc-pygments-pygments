@@ -90,7 +90,6 @@ class Json5Lexer(RegexLexer):
             (r'\s+', Whitespace),
         ],
         'object_value': [
-            (r'=', Operator),
             (r',', Punctuation, '#pop'),
             (r'\}', Punctuation, '#pop:2'),
             include('root'),
